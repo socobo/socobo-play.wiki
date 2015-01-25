@@ -25,7 +25,7 @@ _API version:_ v1
 	- pictureUrl
 
 ##Section - SignUp
-- URL:
+- URL: /signup
 - needed fields:
 	- userName
 	- email --> rename to emailAddress to match w/ Login?
@@ -33,11 +33,12 @@ _API version:_ v1
 	- passwordRepeat
 	
 - return data:
-	- createdAt
-	- userName
-	- name --> why?
-	- email --> rename to emailAddress to match w/ Login?
-	- pictureUrl
+  - User
+    - createdAt
+    - userName
+    - name --> why?
+    - email --> rename to emailAddress to match w/ Login?
+    - pictureUrl
 	
 - missing return data:
 
