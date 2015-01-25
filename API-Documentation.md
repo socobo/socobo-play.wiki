@@ -23,6 +23,7 @@ _API version:_ v1
 - missing return data:
 	- userName
 	- pictureUrl
+
 ##Section - SignUp
 - URL:
 - needed fields:
