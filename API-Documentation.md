@@ -12,6 +12,7 @@ _Version:_ 	1.0
 _API version:_ v1
 
 ##Section - Login				
+### HTTP POST
 - URL: /login
 - needed fields:
 	- emailAddress / userName
@@ -19,12 +20,9 @@ _API version:_ v1
 	
 - return data:
 	- authToken (in Cookie)
-	
-- missing return data:
-	- userName
-	- pictureUrl
 
 ##Section - SignUp
+### HTTP POST
 - URL: /signup
 - needed fields:
 	- userName
@@ -44,10 +42,10 @@ _API version:_ v1
 
 
 ##Section - Profile
-- needed fields:
-	
-	
+### HTTP GET
+- URL: /{userName}
 - return data:
+  - User (s.a.)
 	
 	
 - missing return data:
