@@ -66,6 +66,7 @@ _Base api url:_ /api/v1/
     },
     "categories":["Fruit", "Breakfast"]
 }`
+
 #### HTTP POST
 create a new Item and add it to the fridge
 -URL: /{userName}/fridge/items
