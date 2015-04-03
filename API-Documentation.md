@@ -34,6 +34,7 @@ _Base api url:_ /api/v1/
 	
 - return data:
   - User:
+
     `{"createdAt": date,
     "userName": "name",
     "name": "actual name",
@@ -54,10 +55,22 @@ _Base api url:_ /api/v1/
   - Fridge
 
 ### Items
+#### HTTP GET
+-URL: /{userName}/fridge/items/{id}
+-Response
+  - Item `{
+    "amount":"2",
+    "unit":"PIECE",
+    "produce": {
+        "name":"Butter"
+    },
+    "categories":["Fruit", "Breakfast"]
+}`
 #### HTTP POST
 create a new Item and add it to the fridge
 -URL: /{userName}/fridge/items
 - POST body
+Item
 `{
     "amount":"2",
     "unit":"PIECE",
@@ -66,7 +79,22 @@ create a new Item and add it to the fridge
     },
     "categories":["Fruit", "Breakfast"]
 }`
+- Response:
+  - Fridge
 
+#### HTTP PUT
+edit/change an item in the fridge
+-URL: /{userName}/fridge/items/{id}
+- PUT body
+Item
+`{
+    "amount":"3",
+    "unit":"PIECE",
+    "produce": {
+        "name":"Butter"
+    },
+    "categories":["Fruit", "Breakfast"]
+}`
 ##Section - Recipes
 - needed fields:
 	
