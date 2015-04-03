@@ -11,6 +11,8 @@ _Version:_ 	1.0
 
 _API version:_ v1
 
+_Base api url:_ /api/v1/
+
 ##Section - Login				
 ### HTTP POST
 - URL: /login
@@ -24,22 +26,19 @@ _API version:_ v1
 ##Section - SignUp
 ### HTTP POST
 - URL: /signup
-- needed fields:
+- POST body:
 	- userName
 	- email --> rename to emailAddress to match w/ Login?
 	- password
 	- passwordRepeat
 	
 - return data:
-  - User
-    - createdAt
-    - userName
-    - name --> why?
-    - email --> rename to emailAddress to match w/ Login?
-    - pictureUrl
-	
-- missing return data:
-
+  - User:
+    {"createdAt": date,
+    "userName": "name",
+    "name": "actual name",
+    "emailAddress": "mail@example.com".
+    "pictureUrl": "https://location.of.picture/img.jpg"}
 
 ##Section - Profile
 ### HTTP GET
@@ -47,18 +46,27 @@ _API version:_ v1
 - return data:
   - User (s.a.)
 	
-	
-- missing return data:
-	
 ##Section - Frigde
-- needed fields:
-	
-	
+###Fridge
+#### HTTP GET
+-URL: /{userName}/fridge
 - return data:
-	
-	
-- missing return data:
-	
+  - Fridge
+
+### Items
+#### HTTP POST
+create a new Item and add it to the fridge
+-URL: /{userName}/fridge/items
+- POST body
+`{
+    "amount":"2",
+    "unit":"PIECE",
+    "produce": {
+        "name":"Butter"
+    },
+    "categories":["Fruit", "Breakfast"]
+}`
+
 ##Section - Recipes
 - needed fields:
 	
