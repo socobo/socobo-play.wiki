@@ -34,11 +34,11 @@ _Base api url:_ /api/v1/
 	
 - return data:
   - User:
-    {"createdAt": date,
+    `{"createdAt": date,
     "userName": "name",
     "name": "actual name",
     "emailAddress": "mail@example.com".
-    "pictureUrl": "https://location.of.picture/img.jpg"}
+    "pictureUrl": "https://location.of.picture/img.jpg"}`
 
 ##Section - Profile
 ### HTTP GET
