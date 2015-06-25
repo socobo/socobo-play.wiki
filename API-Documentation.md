@@ -100,6 +100,8 @@ Item
 #### HTTP DELETE
 remove an item from the users fridge
 - URL: /{userName}/fridge/items/{id}
+- HTTP HEADER
+  - X-AUTH-TOKEN
 - Request DELETE body:
   - empty
 - Response body: 
