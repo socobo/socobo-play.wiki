@@ -99,11 +99,11 @@ Item
 
 #### HTTP DELETE
 remove an item from the users fridge
--URL: /{userName}/fridge/items/{id}
--Request DELETE body:
-  -empty
--Response body: 
-  -updated fridge
+- URL: /{userName}/fridge/items/{id}
+- Request DELETE body:
+  - empty
+- Response body: 
+  - updated fridge
 
 ##Section - Recipes
 - needed fields:
