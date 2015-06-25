@@ -103,7 +103,7 @@ remove an item from the users fridge
 - Request DELETE body:
   - empty
 - Response body: 
-  - updated fridge
+  - updated fridge as JSON
 
 ##Section - Recipes
 - needed fields:
